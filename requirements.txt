@@ -1,0 +1,8 @@
+# OR-Tools 教材相依套件
+# 注意：ortools 目前（2026-01, v9.15）僅提供 Python 3.9–3.13 的 wheel。
+# 系統若為 Python 3.14，請先建立 Python 3.13 venv（見 setup_env.md）。
+ortools>=9.12
+matplotlib>=3.8
+pandas>=2.0
+jupyter>=1.0
+nbconvert>=7.0
